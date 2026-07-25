@@ -193,3 +193,17 @@
 <img width="316" height="236" alt="Untitled - July 25, 2026 at 15 02 30 (1)" src="https://github.com/user-attachments/assets/0c154c1c-96d7-43b0-91be-f375e2a103ea" />
 
 <img width="316" height="236" alt="Untitled - July 25, 2026 at 15 02 30 (2)" src="https://github.com/user-attachments/assets/41e92a79-7ccc-40ff-9c54-a7b3b5b9943b" />
+
+---
+
+## 游戏视频展示与下载链接
+
+### 视频展示：
+
+    * Youtube：
+    
+    * 哔哩哔哩：
+
+### 下载链接（需要VPN）：
+
+
