@@ -188,6 +188,8 @@
 ---
 
 ## 🎮 游戏画面
-<img width="226" height="170" alt="Untitled - July 25, 2026 at 15 02 30" src="https://github.com/user-attachments/assets/ed86a8d4-5572-4953-83ba-1c33307bb25d" />
-<img width="258" height="194" alt="Untitled - July 25, 2026 at 15 02 30 (1)" src="https://github.com/user-attachments/assets/0c154c1c-96d7-43b0-91be-f375e2a103ea" />
+<img width="316" height="236" alt="Untitled - July 25, 2026 at 15 02 30" src="https://github.com/user-attachments/assets/ed86a8d4-5572-4953-83ba-1c33307bb25d" />
+
+<img width="316" height="236" alt="Untitled - July 25, 2026 at 15 02 30 (1)" src="https://github.com/user-attachments/assets/0c154c1c-96d7-43b0-91be-f375e2a103ea" />
+
 <img width="316" height="236" alt="Untitled - July 25, 2026 at 15 02 30 (2)" src="https://github.com/user-attachments/assets/41e92a79-7ccc-40ff-9c54-a7b3b5b9943b" />
