@@ -1,4 +1,4 @@
-# Lost-Bear
+# Lost-Bear （归家之途）
 > RPG Maker MV｜像素冒险游戏
 
 ## 🧸 项目介绍
