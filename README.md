@@ -198,12 +198,13 @@
 
 ## 游戏视频展示与下载链接
 
-### 视频展示：
+### 视频展示
 
-    * Youtube：
+    * Youtube：https://youtu.be/2ftW3CcRvFc
     
     * 哔哩哔哩：
 
-### 下载链接（需要VPN）：
+### 下载链接（需要VPN）
 
+    链接：https://wangdacan.itch.io/lost-bear
 
