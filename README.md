@@ -3,6 +3,8 @@
 
 > 游戏演示链接：https://www.bilibili.com/video/BV1cx3G6PERu?vd_source=e6f10fdf74fcef359acc9a878c171c1a)
 
+> 游戏下载链接：https://wangdacan.itch.io/lost-bear
+
 ---
 
 ## 🧸 项目介绍
@@ -200,10 +202,4 @@
 
 ---
 
-
-    
-
-### 下载链接（需要VPN）
-
-    链接：https://wangdacan.itch.io/lost-bear
 
