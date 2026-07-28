@@ -1,6 +1,10 @@
 # Lost-Bear （归家之途）
 > RPG Maker MV｜像素冒险游戏
 
+> 游戏演示链接：https://www.bilibili.com/video/BV1cx3G6PERu?vd_source=e6f10fdf74fcef359acc9a878c171c1a)
+
+---
+
 ## 🧸 项目介绍
 
 该项目是一款基于 RPG Maker MV 开发的实验性游戏 Prototype。灵感来源于3D恐怖游戏《The Path》，并结合规训（Disciplinary Power）理论，旨在探讨一个问题：
@@ -196,13 +200,7 @@
 
 ---
 
-## 游戏视频展示与下载链接
 
-### 视频展示
-
-    * 哔哩哔哩：https://www.bilibili.com/video/BV1cx3G6PERu?vd_source=e6f10fdf74fcef359acc9a878c171c1a
-    
-    * Youtube：https://youtu.be/2ftW3CcRvFc
     
 
 ### 下载链接（需要VPN）
